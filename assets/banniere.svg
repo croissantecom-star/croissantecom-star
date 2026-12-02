@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="titre desc">
 <title id="titre">Gaspard Guillot, ingénieur IT, ESIEA Paris</title>
-<desc id="desc">Ciel de nuit animé au-dessus des toits de Paris, lune en croissant et tour Eiffel dorée. Un terminal écrit tour à tour : orchestre une équipe de 14 agents IA ; énergie, open data et API publiques ; une nuit, cinq défis, zéro sommeil.</desc>
+<desc id="desc">Ciel de nuit animé au-dessus des toits de Paris, lune en croissant et tour Eiffel dorée. Un terminal écrit tour à tour : énergie, open data et API publiques ; une nuit, cinq défis, zéro sommeil ; git push le vendredi ? évidemment.</desc>
 <style>
 text{font-family:'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif}
 .mono{font:22px 'Cascadia Code','JetBrains Mono','SF Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace;fill:#e2e8f0}
@@ -26,9 +26,9 @@ text{font-family:'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif}
 .ligne{animation:ligne 12s linear infinite}
 @keyframes ligne{0%{opacity:1}31%{opacity:1}33.3%{opacity:0}100%{opacity:0}}
 @keyframes clignote{0%{opacity:1}50%{opacity:0}}
-@keyframes frappe0{0%{transform:translateX(-475.2px);animation-timing-function:steps(36,end)}14%{transform:translateX(0)}100%{transform:translateX(0)}}
-@keyframes frappe1{0%{transform:translateX(-462px);animation-timing-function:steps(35,end)}14%{transform:translateX(0)}100%{transform:translateX(0)}}
-@keyframes frappe2{0%{transform:translateX(-448.8px);animation-timing-function:steps(34,end)}14%{transform:translateX(0)}100%{transform:translateX(0)}}
+@keyframes frappe0{0%{transform:translateX(-462px);animation-timing-function:steps(35,end)}14%{transform:translateX(0)}100%{transform:translateX(0)}}
+@keyframes frappe1{0%{transform:translateX(-448.8px);animation-timing-function:steps(34,end)}14%{transform:translateX(0)}100%{transform:translateX(0)}}
+@keyframes frappe2{0%{transform:translateX(-435.6px);animation-timing-function:steps(33,end)}14%{transform:translateX(0)}100%{transform:translateX(0)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs>
@@ -46,9 +46,9 @@ text{font-family:'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif}
 <filter id="halo" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
 <filter id="ombre" x="-10%" y="-30%" width="120%" height="160%"><feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#7c3aed" flood-opacity=".6"/></filter>
 <mask id="croissant"><circle cx="790" cy="86" r="34" fill="#fff"/><circle cx="805" cy="76" r="30" fill="#000"/></mask>
-<mask id="m0"><rect x="100" y="232" width="479.2" height="36" fill="#fff" style="animation:frappe0 12s infinite 0s"/></mask>
-<mask id="m1"><rect x="100" y="232" width="466" height="36" fill="#fff" style="animation:frappe1 12s infinite 4s"/></mask>
-<mask id="m2"><rect x="100" y="232" width="452.8" height="36" fill="#fff" style="animation:frappe2 12s infinite 8s"/></mask>
+<mask id="m0"><rect x="100" y="232" width="466" height="36" fill="#fff" style="animation:frappe0 12s infinite 0s"/></mask>
+<mask id="m1"><rect x="100" y="232" width="452.8" height="36" fill="#fff" style="animation:frappe1 12s infinite 4s"/></mask>
+<mask id="m2"><rect x="100" y="232" width="439.6" height="36" fill="#fff" style="animation:frappe2 12s infinite 8s"/></mask>
 </defs>
 <g clip-path="url(#cadre)">
 <rect width="1200" height="360" fill="url(#ciel)"/>
@@ -68,7 +68,7 @@ text{font-family:'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif}
 <text x="72" y="88" class="entree" style="animation-delay:.1s;font-size:15px;font-weight:600;letter-spacing:4px;fill:#a5b4fc">NUIT DE L'INFO 2026 · LUCIA CAMINOS</text>
 <text x="69" y="158" class="entree" filter="url(#ombre)" style="animation-delay:.25s;font-size:64px;font-weight:700;fill:url(#nom)">Gaspard Guillot</text>
 <text x="72" y="202" class="entree" style="animation-delay:.45s;font-size:26px;font-weight:500;fill:#cbd5ff">Ingénieur IT · ESIEA Paris</text>
-<g class="entree" style="animation-delay:.65s"><text x="72" y="258" class="mono" style="fill:#7ee787">❯</text><g class="ligne" style="animation-delay:0s"><text x="100" y="258" class="mono" textLength="475.2" lengthAdjust="spacingAndGlyphs" mask="url(#m0)">orchestre une équipe de 14 agents IA</text><rect x="578.2" y="240" width="11" height="22" rx="1.5" fill="#7ee787" style="animation:frappe0 12s infinite 0s,clignote 1s steps(1) infinite"/></g><g class="ligne" style="animation-delay:4s;opacity:0"><text x="100" y="258" class="mono" textLength="462" lengthAdjust="spacingAndGlyphs" mask="url(#m1)">énergie, open data et API publiques</text><rect x="565" y="240" width="11" height="22" rx="1.5" fill="#7ee787" style="animation:frappe1 12s infinite 4s,clignote 1s steps(1) infinite"/></g><g class="ligne" style="animation-delay:8s;opacity:0"><text x="100" y="258" class="mono" textLength="448.8" lengthAdjust="spacingAndGlyphs" mask="url(#m2)">une nuit, cinq défis, zéro sommeil</text><rect x="551.8" y="240" width="11" height="22" rx="1.5" fill="#7ee787" style="animation:frappe2 12s infinite 8s,clignote 1s steps(1) infinite"/></g></g>
+<g class="entree" style="animation-delay:.65s"><text x="72" y="258" class="mono" style="fill:#7ee787">❯</text><g class="ligne" style="animation-delay:0s"><text x="100" y="258" class="mono" textLength="462" lengthAdjust="spacingAndGlyphs" mask="url(#m0)">énergie, open data et API publiques</text><rect x="565" y="240" width="11" height="22" rx="1.5" fill="#7ee787" style="animation:frappe0 12s infinite 0s,clignote 1s steps(1) infinite"/></g><g class="ligne" style="animation-delay:4s;opacity:0"><text x="100" y="258" class="mono" textLength="448.8" lengthAdjust="spacingAndGlyphs" mask="url(#m1)">une nuit, cinq défis, zéro sommeil</text><rect x="551.8" y="240" width="11" height="22" rx="1.5" fill="#7ee787" style="animation:frappe1 12s infinite 4s,clignote 1s steps(1) infinite"/></g><g class="ligne" style="animation-delay:8s;opacity:0"><text x="100" y="258" class="mono" textLength="435.6" lengthAdjust="spacingAndGlyphs" mask="url(#m2)">git push le vendredi ? évidemment</text><rect x="538.6" y="240" width="11" height="22" rx="1.5" fill="#7ee787" style="animation:frappe2 12s infinite 8s,clignote 1s steps(1) infinite"/></g></g>
 </g>
 <rect x=".5" y=".5" width="1199" height="359" rx="20" fill="none" stroke="#fff" stroke-opacity=".08"/>
 </svg>
