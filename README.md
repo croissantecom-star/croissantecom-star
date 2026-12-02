@@ -11,18 +11,19 @@
 
 ### 🌙 En ce moment : la Nuit de l'Info 2026
 
-Du jeudi 3 décembre à 16h39 au vendredi à 8h01, je mène l'équipe **LUCIA CAMINOS** de l'ESIEA Paris. J'écris le plan, je découpe le travail en pôles et je dirige une équipe de quatorze agents IA qui codent, testent et mettent en ligne sur [nuitlucide.fr](https://nuitlucide.fr). Le code sera dans l'organisation [nuit-lucide](https://github.com/nuit-lucide).
+Du jeudi 3 décembre à 16h39 au vendredi à 8h01, je mène l'équipe **LUCIA CAMINOS** de l'ESIEA Paris. Le site sera sur [nuitlucide.fr](https://nuitlucide.fr), le code dans l'organisation [nuit-lucide](https://github.com/nuit-lucide).
 
 ### ⚡ Ce que je construis
 
 | | |
 |---|---|
-| **[Jour Tempo](https://jourtempo.fr)** | La couleur Tempo d'aujourd'hui et de demain dès son annonce, les jours rouges et blancs restants de la saison et le calendrier du mois. |
-| **[evcc](https://github.com/evcc-io/evcc/pull/36770)** | Contribution fusionnée : le tarif EDF EJP dans evcc, le logiciel libre de recharge solaire des voitures électriques. |
+| 🔌 **[Jour Tempo](https://jourtempo.fr)** | La couleur Tempo d'aujourd'hui et de demain dès son annonce. Une API gratuite, des clients [Python](https://github.com/jourtempo/jourtempo-python), [JavaScript](https://github.com/jourtempo/jourtempo-js) et [R](https://github.com/jourtempo/jourtempo-r), des intégrations [Home Assistant](https://github.com/jourtempo/ha-jourtempo), [Jeedom](https://github.com/jourtempo/jourtempo-jeedom) et [Gladys](https://github.com/jourtempo/gladys-jourtempo), une [bibliothèque ESP32](https://github.com/jourtempo/tempo-esp32) et l'[historique depuis 2014](https://github.com/jourtempo/tempo-historique) en données ouvertes. |
+| 🚆 **[Train Nomade](https://trainnomade.fr)** | Les trains de nuit au départ de Paris, les lignes de France en relief et la position estimée de votre train en direct. Les [données ouvertes](https://github.com/trainnomade/donnees-ouvertes) sont publiées en CSV et GeoJSON. |
+| 🔋 **Contributions** | Le tarif EDF EJP dans [evcc](https://github.com/evcc-io/evcc/pull/36770), et les clients Jour Tempo dans [awesome-green-software](https://github.com/Green-Software-Foundation/awesome-green-software/pull/253). |
 
 ### 🧰 Mes outils
 
-<img src="https://skillicons.dev/icons?i=py,bash,js,ts,nodejs,html,css,docker,linux,git,githubactions,cloudflare&perline=12" alt="Python, Bash, JavaScript, TypeScript, Node.js, HTML, CSS, Docker, Linux, Git, GitHub Actions, Cloudflare">
+<img src="https://skillicons.dev/icons?i=py,r,js,ts,nodejs,go,cpp,php,arduino,bash,docker,linux,git,githubactions,cloudflare,html,css&perline=9" alt="Python, R, JavaScript, TypeScript, Node.js, Go, C++, PHP, Arduino, Bash, Docker, Linux, Git, GitHub Actions, Cloudflare, HTML, CSS">
 
 ### 🐍 Mon année sur GitHub
 
@@ -33,5 +34,3 @@ Du jeudi 3 décembre à 16h39 au vendredi à 8h01, je mène l'équipe **LUCIA CA
     <img alt="Un serpent parcourt mon calendrier de contributions et mange chaque case verte." src="https://raw.githubusercontent.com/croissantecom-star/croissantecom-star/output/serpent-clair.svg">
   </picture>
 </p>
-
-<sub>La bannière est dessinée en SVG par <a href="outils/banniere.mjs">un petit script</a>, sans service extérieur, et s'arrête de bouger si votre système demande moins d'animations. Le serpent est redessiné chaque nuit par une GitHub Action.</sub>

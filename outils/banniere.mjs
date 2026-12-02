@@ -9,9 +9,9 @@ const L = 1200;
 const H = 360;
 const CYCLE = 12; // secondes pour les trois lignes du terminal
 const LIGNES = [
-  'orchestre une équipe de 14 agents IA',
   'énergie, open data et API publiques',
   'une nuit, cinq défis, zéro sommeil',
+  'git push le vendredi ? évidemment',
 ];
 const X_INVITE = 72;
 const X_TEXTE = 100;
