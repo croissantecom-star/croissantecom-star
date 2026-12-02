@@ -1,0 +1,37 @@
+name: Serpent des contributions
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: serpent
+  cancel-in-progress: true
+
+jobs:
+  serpent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Dessiner le serpent
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/serpent.svg?palette=github-dark&color_snake=#a78bfa&color_dots=#161b22,#2e1065,#5b21b6,#7c3aed,#c4b5fd
+            dist/serpent-clair.svg?color_snake=#7c3aed&color_dots=#ebedf0,#ddd6fe,#c4b5fd,#8b5cf6,#6d28d9
+
+      - name: Publier dans la branche output
+        uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "chore: serpent du jour"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

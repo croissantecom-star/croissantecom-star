@@ -1,3 +1,37 @@
-# Gaspard Guillot
+<a href="https://nuitlucide.fr">
+  <img src="assets/banniere.svg" width="100%" alt="Gaspard Guillot, ingénieur IT à l'ESIEA Paris. Ciel de nuit animé sur les toits de Paris, avec la tour Eiffel dorée.">
+</a>
 
-Ingénieur IT · ESIEA Paris
+<p align="center">
+  <a href="https://nuitlucide.fr"><img alt="Site de l'équipe : nuitlucide.fr" src="https://img.shields.io/badge/nuitlucide.fr-Nuit_de_l%27Info_2026-7c3aed?style=for-the-badge&logo=cloudflare&logoColor=white"></a>
+  <a href="https://github.com/nuit-lucide"><img alt="Équipe LUCIA CAMINOS sur GitHub" src="https://img.shields.io/badge/%C3%A9quipe-LUCIA_CAMINOS-0d1117?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://jourtempo.fr"><img alt="Projet : jourtempo.fr" src="https://img.shields.io/badge/projet-jourtempo.fr-1d4ed8?style=for-the-badge"></a>
+  <a href="mailto:gaspard.guillot@et.esiea.fr"><img alt="M'écrire à gaspard.guillot@et.esiea.fr" src="https://img.shields.io/badge/m%27%C3%A9crire-ESIEA-ea4335?style=for-the-badge"></a>
+</p>
+
+### 🌙 En ce moment : la Nuit de l'Info 2026
+
+Du jeudi 3 décembre à 16h39 au vendredi à 8h01, je mène l'équipe **LUCIA CAMINOS** de l'ESIEA Paris. J'écris le plan, je découpe le travail en pôles et je dirige une équipe de quatorze agents IA qui codent, testent et mettent en ligne sur [nuitlucide.fr](https://nuitlucide.fr). Le code sera dans l'organisation [nuit-lucide](https://github.com/nuit-lucide).
+
+### ⚡ Ce que je construis
+
+| | |
+|---|---|
+| **[Jour Tempo](https://jourtempo.fr)** | La couleur Tempo d'aujourd'hui et de demain dès son annonce, les jours rouges et blancs restants de la saison et le calendrier du mois. |
+| **[evcc](https://github.com/evcc-io/evcc/pull/36770)** | Contribution fusionnée : le tarif EDF EJP dans evcc, le logiciel libre de recharge solaire des voitures électriques. |
+
+### 🧰 Mes outils
+
+<img src="https://skillicons.dev/icons?i=py,bash,js,ts,nodejs,html,css,docker,linux,git,githubactions,cloudflare&perline=12" alt="Python, Bash, JavaScript, TypeScript, Node.js, HTML, CSS, Docker, Linux, Git, GitHub Actions, Cloudflare">
+
+### 🐍 Mon année sur GitHub
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/croissantecom-star/croissantecom-star/output/serpent.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/croissantecom-star/croissantecom-star/output/serpent-clair.svg">
+    <img alt="Un serpent parcourt mon calendrier de contributions et mange chaque case verte." src="https://raw.githubusercontent.com/croissantecom-star/croissantecom-star/output/serpent-clair.svg">
+  </picture>
+</p>
+
+<sub>La bannière est dessinée en SVG par <a href="outils/banniere.mjs">un petit script</a>, sans service extérieur, et s'arrête de bouger si votre système demande moins d'animations. Le serpent est redessiné chaque nuit par une GitHub Action.</sub>
