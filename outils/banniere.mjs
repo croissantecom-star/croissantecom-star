@@ -1,18 +1,21 @@
 #!/usr/bin/env node
 // Dessine assets/banniere.svg : ciel de nuit sur Paris, lune en croissant, tour Eiffel dorée
-// et un terminal qui tape trois lignes. Tout est calculé ici, sans service extérieur.
+// et un terminal qui tape ses lignes tour à tour. Tout est calculé ici, sans service extérieur.
 //   node outils/banniere.mjs
 // Les animations sont en CSS : elles s'arrêtent si le visiteur demande moins de mouvement.
 import { mkdirSync, writeFileSync } from 'node:fs';
 
+const n1 = (v) => Math.round(v * 10) / 10;
 const L = 1200;
 const H = 360;
-const CYCLE = 12; // secondes pour les trois lignes du terminal
 const LIGNES = [
   'énergie, open data et API publiques',
-  'une nuit, cinq défis, zéro sommeil',
   'git push le vendredi ? évidemment',
 ];
+const PAR_LIGNE = 4; // secondes d'affichage de chaque ligne du terminal
+const CYCLE = PAR_LIGNE * LIGNES.length;
+const FIN_FRAPPE = n1((1.68 / CYCLE) * 100); // la frappe dure 1,68 s, quel que soit le nombre de lignes
+const PART = 100 / LIGNES.length; // part du cycle où chaque ligne est visible
 const X_INVITE = 72;
 const X_TEXTE = 100;
 const Y_TERMINAL = 258;
@@ -27,7 +30,6 @@ const hasard = () => {
   return graine / 4294967296;
 };
 const entre = (a, b) => a + (b - a) * hasard();
-const n1 = (v) => Math.round(v * 10) / 10;
 const anime = (duree, delai) => `animation-duration:${n1(duree)}s;animation-delay:${n1(delai)}s`;
 
 // Ciel : petites étoiles qui scintillent chacune à son rythme, et quelques étincelles à quatre branches.
@@ -82,7 +84,7 @@ const masques = [];
 const lignes = LIGNES.map((texte, i) => {
   const n = [...texte].length;
   const d = n1(n * CHASSE);
-  frappe.push(`@keyframes frappe${i}{0%{transform:translateX(-${d}px);animation-timing-function:steps(${n},end)}14%{transform:translateX(0)}100%{transform:translateX(0)}}`);
+  frappe.push(`@keyframes frappe${i}{0%{transform:translateX(-${d}px);animation-timing-function:steps(${n},end)}${FIN_FRAPPE}%{transform:translateX(0)}100%{transform:translateX(0)}}`);
   masques.push(`<mask id="m${i}"><rect x="${X_TEXTE}" y="232" width="${d + 4}" height="36" fill="#fff" style="animation:frappe${i} ${CYCLE}s infinite ${i * fenetre}s"/></mask>`);
   return `<g class="ligne" style="animation-delay:${i * fenetre}s${i ? ';opacity:0' : ''}">`
     + `<text x="${X_TEXTE}" y="${Y_TERMINAL}" class="mono" textLength="${d}" lengthAdjust="spacingAndGlyphs" mask="url(#m${i})">${texte}</text>`
@@ -90,7 +92,7 @@ const lignes = LIGNES.map((texte, i) => {
 }).join('');
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L} ${H}" width="${L}" height="${H}" role="img" aria-labelledby="titre desc">
-<title id="titre">Gaspard Guillot, ingénieur IT, ESIEA Paris</title>
+<title id="titre">Gaspard Guillot, ingénieur IT</title>
 <desc id="desc">Ciel de nuit animé au-dessus des toits de Paris, lune en croissant et tour Eiffel dorée. Un terminal écrit tour à tour : ${LIGNES.join(' ; ')}.</desc>
 <style>
 text{font-family:'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif}
@@ -115,7 +117,7 @@ text{font-family:'Segoe UI','Helvetica Neue',Ubuntu,Arial,sans-serif}
 .entree{animation:entree .9s cubic-bezier(.2,.7,.2,1) backwards}
 @keyframes entree{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .ligne{animation:ligne ${CYCLE}s linear infinite}
-@keyframes ligne{0%{opacity:1}31%{opacity:1}33.3%{opacity:0}100%{opacity:0}}
+@keyframes ligne{0%{opacity:1}${n1(PART - 2.3)}%{opacity:1}${n1(PART)}%{opacity:0}100%{opacity:0}}
 @keyframes clignote{0%{opacity:1}50%{opacity:0}}
 ${frappe.join('\n')}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
@@ -152,9 +154,8 @@ ${masques.join('\n')}
 <circle cx="${c}" cy="136" r="2.4" fill="#fff4c2" class="balise"/>
 <g fill="url(#toits)">${immeubles.join('')}</g>
 <g fill="#ffd27a" opacity=".85">${fenetres.join('')}</g>
-<text x="${X_INVITE}" y="88" class="entree" style="animation-delay:.1s;font-size:15px;font-weight:600;letter-spacing:4px;fill:#a5b4fc">NUIT DE L'INFO 2026 · LUCIA CAMINOS</text>
 <text x="${X_INVITE - 3}" y="158" class="entree" filter="url(#ombre)" style="animation-delay:.25s;font-size:64px;font-weight:700;fill:url(#nom)">Gaspard Guillot</text>
-<text x="${X_INVITE}" y="202" class="entree" style="animation-delay:.45s;font-size:26px;font-weight:500;fill:#cbd5ff">Ingénieur IT · ESIEA Paris</text>
+<text x="${X_INVITE}" y="202" class="entree" style="animation-delay:.45s;font-size:26px;font-weight:500;fill:#cbd5ff">Ingénieur IT</text>
 <g class="entree" style="animation-delay:.65s"><text x="${X_INVITE}" y="${Y_TERMINAL}" class="mono" style="fill:#7ee787">❯</text>${lignes}</g>
 </g>
 <rect x=".5" y=".5" width="${L - 1}" height="${H - 1}" rx="20" fill="none" stroke="#fff" stroke-opacity=".08"/>
